@@ -99,7 +99,7 @@
 
 2.3.6 Protótipo de tela
 
-![Protótipo de tela - Alterar dados ](https://github.com/sant0sl/MeuEmpregado_LeoEDaniel/blob/master/MeuEmpregado/doc/prototipos/Alterar%20Dados.png)
+![Protótipo de tela - Alterar dados ](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Alterar%20Dados.png)
 
 
 ## 2.4 Caso de uso 04 - Pesquisar empregados
@@ -125,7 +125,7 @@
 
 2.4.6 Protótipo de tela
 
-![Protótipo de tela - Pesquisar empregados ](https://github.com/sant0sl/MeuEmpregado_LeoEDaniel/blob/master/MeuEmpregado/doc/prototipos/Pesquisar%20Empregado.png)
+![Protótipo de tela - Pesquisar empregados ](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/procurar%20Empregados.png)
 
 
 ## 2.4 Caso de uso 05 - Exibir empregado
@@ -140,8 +140,8 @@
 
 2.4.3 Fluxo principal
 
-_1. Usuário - Seleciona o botão Voltar_
-_2. Sistema - Redireciona para página de login_
+1. Usuário - Seleciona o botão Voltar
+2. Sistema - Redireciona para página de login
 
 2.4.4 Fluxo alternativos
 
@@ -149,4 +149,4 @@ _2. Sistema - Redireciona para página de login_
 
 2.4.6 Protótipo de tela
 
-![Prototipo de tela - Exibir empregado](https://github.com/sant0sl/MeuEmpregado_LeoEDaniel/blob/master/MeuEmpregado/doc/prototipos/Exibir%20empregado.png)
+![Prototipo de tela - Exibir empregado](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Ver%20Informa%C3%A7%C3%B5es%20do%20Empregado.png)
