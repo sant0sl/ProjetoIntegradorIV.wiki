@@ -2,7 +2,7 @@
 
 ## 1 Diagrama de caso de uso
 
-![Diagrama de caso de uso](https://github.com/sant0sl/MeuEmpregado_LeoEDaniel/blob/master/MeuEmpregado/doc/Diagrama%20de%20caso%20de%20uso.png)
+![Diagrama de caso de uso](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Diagrama%20de%20Caso%20de%20Uso.jpg)
 
 
 ## 2 Especificação de caso de uso
@@ -17,32 +17,31 @@
 
 2.1.3 Fluxo principal
 
-_1. Usuário - Informar dados pessoais_
-_2. Usuário - Informar dados de endereços_
-_3. Usuário - Inserir e-mail e senha_
-_4. Usuário - Seleciona o botão Criar Conta_
-_5. Sistema - Verifica dados_
-_6. Sistema - Salva dados no banco_
-_7. Sistema - Redireciona para página de login_
+1. Usuário - Informar dados pessoais
+2. Usuário - Informar dados de endereços
+3. Usuário - Inserir e-mail e senha
+4. Usuário - Seleciona o botão Criar Conta
+5. Sistema - Verifica dados
+6. Sistema - Salva dados no banco
+7. Sistema - Redireciona para página de login
 
 2.1.4 Fluxo alternativos
 
 2.3.4.1 Dados inválidos
 
-_5..._
-_6. Sistema - Informa ao usuário que existe dados inválidos_
-_7. Usuário - Alterar dados inválidos_
-_8. Sistema - Salva dados no banco_
-_9. Sistema - Redireciona para página de login_
+5...
+6. Sistema - Informa ao usuário que existe dados inválidos
+7. Usuário - Alterar dados inválidos
+8. Sistema - Salva dados no banco
+9. Sistema - Redireciona para página de login
 
 2.1.5 Validações e restrições
 
 * Preencher todos os campos obrigatórios;
-* Verificar se o e-mail informado já está cadastrado;
 
 2.1.6 Protótipo de tela
 
-![Protótipo de tela - Realizar cadastro](https://github.com/sant0sl/MeuEmpregado_LeoEDaniel/blob/master/MeuEmpregado/doc/prototipos/Cadastrar%20Empregado.png)
+![Protótipo de tela - Realizar cadastro](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Realizar%20Cadastro%20Empregado.png)
 
 
 ## 2.2 Caso de uso 02 - Efetuar login
