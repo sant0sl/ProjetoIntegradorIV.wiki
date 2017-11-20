@@ -150,3 +150,30 @@
 2.5.6 Protótipo de tela
 
 ![Prototipo de tela - Exibir empregado](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Ver%20Informa%C3%A7%C3%B5es%20do%20Empregado.png)
+
+
+## 2.6 Caso de uso 06 - Desativar Conta
+
+2.6.1 Atores
+
+* Usuário
+
+2.6.2 Pré-condições
+
+* Efetuar login
+
+2.6.3 Fluxo principal
+
+1. Usuário - Seleciona o menu Desativar Conta
+2. Sistema - Apresenta tela para confirmar desativação da conta
+3. Usuário - Confirmar a desativação da conta
+4. Sistema - Realiza a desativação da conta
+5. Sistema - Redireciona para página de login
+
+2.6.4 Fluxo alternativos
+
+2.6.5 Validações e restrições
+
+2.6.6 Protótipo de tela
+
+![Prototipo de tela - Exibir empregado](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Desativar%20Conta.png)
