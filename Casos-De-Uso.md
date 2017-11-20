@@ -77,26 +77,25 @@
 
 2.3.3 Fluxo principal
 
-_1. Usuário - Alterar dados necessários_
-_2. Usuário - Seleciona o botão Alterar dados_
-_3. Sistema - Verifica dados_
-_4. Sistema - Salva dados no banco_
+1. Usuário - Alterar dados necessários
+2. Usuário - Seleciona o botão Alterar dados
+3. Sistema - Verifica dados
+4. Sistema - Salva dados no banco
 
 2.3.4 Fluxo alternativos
 
 2.3.4.1 Dados inválidos
 
-_3..._
-_4. Sistema - Informa ao usuário que existe dados inválidos_
-_5. Usuário - Alterar dados inválidos_
-_6. Usuário - Seleciona o botão Alterar dados_
-_7. Sistema - Verifica dados_
-_8. Sistema - Salva dados no banco_
+3...
+4. Sistema - Informa ao usuário que existe dados inválidos
+5. Usuário - Alterar dados inválidos
+6. Usuário - Seleciona o botão Alterar dados
+7. Sistema - Verifica dados
+8. Sistema - Salva dados no banco
 
 2.3.5 Validações e restrições
 
 * Preencher todos os campos obrigatórios;
-* Verificar se o e-mail informado já está cadastrado;
 
 2.3.6 Protótipo de tela
 
@@ -115,10 +114,10 @@ _8. Sistema - Salva dados no banco_
 
 2.4.3 Fluxo principal
 
-_1. Usuário - Informa parâmetro de pesquisa_
-_2. Sistema - Realiza busca no banco utilizando o parâmetro informado_
-_3. Sistema - Apresenta empregados encontrados_
-_4. Usuário - Seleciona empregado desejado_
+1. Usuário - Informa parâmetro de pesquisa
+2. Sistema - Realiza busca no banco utilizando o parâmetro informado
+3. Sistema - Apresenta empregados encontrados
+4. Usuário - Seleciona empregado desejado
 
 2.4.4 Fluxo alternativos
 
