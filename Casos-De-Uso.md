@@ -128,25 +128,25 @@
 ![Protótipo de tela - Pesquisar empregados ](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/procurar%20Empregados.png)
 
 
-## 2.4 Caso de uso 05 - Exibir empregado
+## 2.5 Caso de uso 05 - Exibir empregado
 
-2.4.1 Atores
+2.5.1 Atores
 
 * Usuário
 
-2.4.2 Pré-condições
+2.5.2 Pré-condições
 
 * Efetuar login
 
-2.4.3 Fluxo principal
+2.5.3 Fluxo principal
 
 1. Usuário - Seleciona o botão Voltar
 2. Sistema - Redireciona para página de login
 
-2.4.4 Fluxo alternativos
+2.5.4 Fluxo alternativos
 
-2.4.5 Validações e restrições
+2.5.5 Validações e restrições
 
-2.4.6 Protótipo de tela
+2.5.6 Protótipo de tela
 
 ![Prototipo de tela - Exibir empregado](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Ver%20Informa%C3%A7%C3%B5es%20do%20Empregado.png)
