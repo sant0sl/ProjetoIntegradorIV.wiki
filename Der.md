@@ -1,0 +1,1 @@
+![DER](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Diagrama%20ER.jpg)
