@@ -2,7 +2,7 @@
 
 ## 1 Diagrama de caso de uso
 
-![Diagrama de caso de uso](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Diagrama%20de%20Caso%20de%20Uso.jpg)
+![Diagrama de caso de uso](https://github.com/sant0sl/MeuEmpregado/blob/master/MeuEmpregadoP/doc/Diagrama%20de%20Casos%20de%20Uso.jpg)
 
 
 ## 2 Especificação de caso de uso
